@@ -5,11 +5,30 @@
 # Regression Models
 **A visual, mathematical and practical course from fundamentals to advanced predictive modeling**
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-087f6d) ![Jupyter](https://img.shields.io/badge/Jupyter-18%20lessons-bb9149) ![Learning](https://img.shields.io/badge/Level-Beginner%20to%20advanced-164c43)
+![Python](https://img.shields.io/badge/Python-3.11%2B-087f6d) ![Jupyter](https://img.shields.io/badge/Jupyter-45%20course%20notebooks-bb9149) ![Learning](https://img.shields.io/badge/Level-Beginner%20to%20advanced-164c43)
 
 [Curriculum](#curriculum) · [Quick start](#quick-start) · [Visual atlas](#visual-atlas) · [References](docs/references.md) · [Original notebooks](#original-notebooks)
 
 </div>
+
+## Start here — choose your path
+
+<img src="assets/academy/roadmap.svg" alt="Five-step learning roadmap" width="100%">
+
+**New to regression? Begin with [START HERE](START_HERE.md), then [00 Orientation](notebooks/00_orientation.ipynb).**
+
+| Order | Track | Notebooks | Outcome |
+|---|---|---:|---|
+| 0 | [Orientation](notebooks/00_orientation.ipynb) | 1 | Run your first model |
+| 1 | [Mathematical foundations](math/README.md) | 8 | Derive and understand the objectives |
+| 2 | [Core curriculum](#curriculum) | 18 | Fit and evaluate standard models |
+| 3 | [Applied laboratory](applied/README.md) | 10 | Build reliable pipelines and uncertainty estimates |
+| 4 | [Research laboratory](research/README.md) | 8 | Design reproducible experiments |
+| 5 | [Capstone](docs/capstone_project.md) | Project | Produce a defensible report |
+
+[Setup / troubleshooting](docs/setup.md) · [Assessment rubric](docs/assessment.md) · [Research protocol](research/protocol.md) · [New visual atlas](assets/academy/README.md)
+
+Every track has an ordered index with notebook and Colab links. Work from theory to example to experiment to self-check.
 
 ## What you will learn
 Start with a constant baseline and ordinary least squares, then progress through optimization, regularization, diagnostics, GLMs, nonlinear and ensemble models, uncertainty, and time-aware evaluation. Logistic regression is included as a classification companion. This is a structured learning collection, not a claim that every statistical regression method is covered.
@@ -87,7 +106,9 @@ All original material is retained:
 - [Original loss notebook](L%28x%29.ipynb)
 
 ## Repository map
-- `notebooks/`: new numbered course
+- `math/`, `applied/`, `research/`: ordered advanced tracks
+- `START_HERE.md`: learning path and schedules
+- `notebooks/`: orientation and numbered core course
 - `docs/`: chapter reading guides and bibliography
 - `assets/`: original visual atlas
 - `src/`: NumPy implementations
