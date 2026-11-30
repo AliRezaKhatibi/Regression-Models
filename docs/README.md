@@ -1,0 +1,22 @@
+# Reading guides
+
+- [01: Regression foundations](01_foundations.md)
+- [02: Simple linear regression and OLS](02_ordinary_least_squares.md)
+- [03: Multiple and multioutput regression](03_multiple_linear.md)
+- [04: Gradient descent from scratch](04_gradient_descent.md)
+- [05: Polynomial regression and splines](05_polynomial_splines.md)
+- [06: Ridge, Lasso and Elastic Net](06_regularization.md)
+- [07: Metrics, validation and leakage](07_evaluation.md)
+- [08: Assumptions and residual diagnostics](08_diagnostics.md)
+- [09: Robust and quantile regression](09_robust_quantile.md)
+- [10: Generalized linear models and count regression](10_glm.md)
+- [11: Logistic regression (classification companion)](11_logistic.md)
+- [12: KNN and support vector regression](12_neighbors_svr.md)
+- [13: Trees, random forests and boosting](13_trees_ensembles.md)
+- [14: Bayesian regression and Gaussian processes](14_bayesian_gp.md)
+- [15: Nonlinear parametric regression](15_nonlinear.md)
+- [16: Neural network regression](16_neural.md)
+- [17: Time-aware regression](17_time_series.md)
+- [18: Capstone: diabetes benchmark](18_capstone.md)
+
+[References](references.md)
