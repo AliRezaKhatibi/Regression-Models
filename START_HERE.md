@@ -56,3 +56,8 @@ The 135-notebook curriculum consists of orientation (1), math (8), core (18), ap
 - [ ] Produce a reproducible benchmark and disclose limitations.
 
 [Return to repository](README.md)
+
+
+## Practice datasets
+
+At any stage, choose a problem from the [Synthetic Regression Data Atlas](data/synthetic/README.md). Begin with S001–S010 for linear models; move to nonlinear, robust, high-dimensional, count, temporal, shifted and multioutput families as your learning progresses.

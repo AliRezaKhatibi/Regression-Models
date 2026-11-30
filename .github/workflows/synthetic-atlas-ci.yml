@@ -1,0 +1,36 @@
+name: Synthetic data atlas checks
+on:
+  push:
+    branches: [main, "upgrade/**"]
+    paths: ["data/synthetic/**", "scripts/*synthetic_atlas*", ".github/workflows/synthetic-atlas-ci.yml"]
+  pull_request:
+    paths: ["data/synthetic/**", "scripts/*synthetic_atlas*", ".github/workflows/synthetic-atlas-ci.yml"]
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python scripts/validate_synthetic_atlas.py
+      - name: Verify byte-for-byte regeneration
+        run: |
+          node scripts/generate_synthetic_atlas.cjs /tmp/regression-atlas
+          python scripts/validate_synthetic_atlas.py --root /tmp/regression-atlas
+          diff -r --exclude=README.md --exclude=atlas.svg data/synthetic /tmp/regression-atlas
+      - run: python -m pip install -r requirements-course.txt
+      - run: python scripts/synthetic_atlas_baseline.py --id S001
+      - run: python scripts/synthetic_atlas_baseline.py --id S101
+      - run: python scripts/synthetic_atlas_baseline.py --id S150
+      - run: python scripts/plot_synthetic_atlas.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-data-plots
+          path: .course-output/synthetic-atlas/
+          include-hidden-files: true

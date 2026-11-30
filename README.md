@@ -44,6 +44,12 @@ Every track has an ordered index with notebook and Colab links. Work from theory
 
 [Advanced visual atlas](assets/academy/advanced/README.md) · [Research checklist](research/CHECKLIST.md)
 
+## Synthetic Data Atlas
+
+<img src="data/synthetic/atlas.svg" alt="150 synthetic datasets across 15 regression problem families" width="100%">
+
+**[Browse 150 ready-to-use CSV datasets](data/synthetic/README.md)** — 25,888 observations with documented mechanisms, deterministic seeds, feature and target schemas, fixed splits, and intentionally difficult research scenarios. [Manifest](data/synthetic/manifest.json) · [Generator](scripts/generate_synthetic_atlas.cjs) · [Baseline runner](scripts/synthetic_atlas_baseline.py)
+
 ## What you will learn
 Start with a constant baseline and ordinary least squares, then progress through optimization, regularization, diagnostics, GLMs, nonlinear and ensemble models, uncertainty, and time-aware evaluation. Logistic regression is included as a classification companion. This is a structured learning collection, not a claim that every statistical regression method is covered.
 
