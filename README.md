@@ -26,6 +26,16 @@ Start with a constant baseline and ordinary least squares, then progress through
 
 The SVGs and GIF are original, deterministic educational illustrations. Notebook plots and metrics are computed by executable Python cells.
 
+## More visual explanations
+
+| Regularization | Uncertainty |
+|---|---|
+| ![Shrinkage](assets/regularization.svg) | ![Uncertainty](assets/uncertainty.svg) |
+| ![Validation](assets/validation.svg) | ![Diagnostics](assets/diagnostics.svg) |
+| ![Tree splits](assets/trees.svg) | ![Loss functions](assets/losses.svg) |
+
+[Full visual atlas](assets/README.md) · [18 worked examples and answers](docs/worked_examples.md) · [Data provenance](data/README.md) · [Three practical scripts](examples/README.md)
+
 ## Quick start
 
 ```bash

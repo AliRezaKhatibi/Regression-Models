@@ -6,6 +6,7 @@ from nbclient import NotebookClient
 root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument("--execute",action="store_true")
+parser.add_argument("--save",action="store_true")
 args=parser.parse_args()
 paths=sorted((root/"notebooks").glob("*.ipynb"))
 assert len(paths)==18
@@ -15,4 +16,7 @@ for path in paths:
         if c.cell_type=="code": ast.parse(c.source)
     if args.execute:
         NotebookClient(nb,timeout=240,kernel_name="python3",resources={"metadata":{"path":str(root)}}).execute()
+    if args.save and args.execute:
+        dest=root/".course-output"/"notebooks"; dest.mkdir(parents=True,exist_ok=True)
+        nbformat.write(nb,dest/path.name)
     print("PASS",path.name)
