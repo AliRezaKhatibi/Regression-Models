@@ -17,6 +17,7 @@ jobs:
       - run: python -m pytest -q
       - run: python scripts/validate_academy.py --execute --save
       - run: python scripts/benchmark_research.py --dataset diabetes --output .course-output/benchmark
+      - run: python examples/real_data_diagnostics.py
       - run: python scripts/generate_academy_visuals.py
       - uses: actions/upload-artifact@v4
         with:

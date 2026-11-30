@@ -26,7 +26,11 @@ Complete [A01–A10](applied/README.md), then run the scripts in [examples](exam
 
 Complete [R01–R08](research/README.md). Read the [research protocol](research/protocol.md), use the benchmark CLI and write a report with fold-level results, assumptions and limitations.
 
-## Step 5 — Capstone and self-assessment
+## Step 5 — Advanced experimental laboratory (optional deep study)
+
+Open [15 advanced experiment families](advanced/README.md). Each family contains six scenarios with controlled configurations, equations, executable plots and research questions. Choose families related to your goal; do not feel obliged to run all 90 before the first capstone.
+
+## Step 6 — Capstone and self-assessment
 
 Use [capstone brief](docs/capstone_project.md) and [assessment rubric](docs/assessment.md). Run [the course validation](docs/setup.md#verify-the-repository), save your evidence and explain your decisions. The final test set must remain untouched during tuning.
 
@@ -37,6 +41,10 @@ Use [capstone brief](docs/capstone_project.md) and [assessment rubric](docs/asse
 | Beginner | 12 | 1–2 math; 3–7 core; 8–10 applied; 11 research essentials; 12 capstone |
 | Practitioner | 6 | orientation; core review; applied labs; research essentials; project |
 | Researcher | 8 | math review; core diagnostics; applied uncertainty; research labs; benchmark; report |
+
+## Extended study schedule
+
+The 135-notebook curriculum consists of orientation (1), math (8), core (18), applied (10), research (8), and advanced experiments (90). The 6–12 week schedules above cover the 45-notebook academy selectively; for the full advanced track, add about 15 weeks at one family per week. These are illustrative schedules, not completion promises.
 
 ## Completion checklist
 

@@ -1,0 +1,32 @@
+{
+  "question": "",
+  "dataset": {
+    "name": "",
+    "version": "",
+    "license": "",
+    "observation_unit": "",
+    "target_units": ""
+  },
+  "design": {
+    "split": "",
+    "group_or_time_column": null,
+    "primary_metric": "MAE",
+    "secondary_metrics": [
+      "RMSE",
+      "R2"
+    ],
+    "outer_folds": 5,
+    "inner_folds": 4,
+    "seeds": [
+      42
+    ],
+    "tuning_budget": "predeclare",
+    "practical_effect": "predeclare"
+  },
+  "models": [
+    "naive baseline",
+    "linear baseline"
+  ],
+  "limitations": [],
+  "commit": ""
+}

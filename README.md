@@ -5,7 +5,7 @@
 # Regression Models
 **A visual, mathematical and practical course from fundamentals to advanced predictive modeling**
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-087f6d) ![Jupyter](https://img.shields.io/badge/Jupyter-45%20course%20notebooks-bb9149) ![Learning](https://img.shields.io/badge/Level-Beginner%20to%20advanced-164c43)
+![Python](https://img.shields.io/badge/Python-3.11%2B-087f6d) ![Jupyter](https://img.shields.io/badge/Jupyter-135%20course%20notebooks-bb9149) ![Learning](https://img.shields.io/badge/Level-Beginner%20to%20advanced-164c43)
 
 [Curriculum](#curriculum) · [Quick start](#quick-start) · [Visual atlas](#visual-atlas) · [References](docs/references.md) · [Original notebooks](#original-notebooks)
 
@@ -24,11 +24,25 @@
 | 2 | [Core curriculum](#curriculum) | 18 | Fit and evaluate standard models |
 | 3 | [Applied laboratory](applied/README.md) | 10 | Build reliable pipelines and uncertainty estimates |
 | 4 | [Research laboratory](research/README.md) | 8 | Design reproducible experiments |
-| 5 | [Capstone](docs/capstone_project.md) | Project | Produce a defensible report |
+| 5 | [Advanced experimental laboratory](advanced/README.md) | 90 | Explore controlled mechanisms and research stress tests |
+| 6 | [Capstone](docs/capstone_project.md) | Project | Produce a defensible report |
 
 [Setup / troubleshooting](docs/setup.md) · [Assessment rubric](docs/assessment.md) · [Research protocol](research/protocol.md) · [New visual atlas](assets/academy/README.md)
 
 Every track has an ordered index with notebook and Colab links. Work from theory to example to experiment to self-check.
+
+## Advanced experimental laboratory
+
+<img src="assets/academy/advanced_map.svg" alt="15 families of advanced experiments" width="100%">
+
+**[Explore 90 advanced notebooks](advanced/README.md)** across 15 families. Each family contains six controlled scenarios, runnable calculations, numerical tables, visualizations, and interpretation questions. They complement the 45 core academy notebooks; they do not replace the beginner sequence.
+
+| Numerical conditioning | Validation and shift |
+|---|---|
+| ![Conditioning](assets/academy/advanced/conditioning.svg) | ![Shift](assets/academy/advanced/shift.svg) |
+| ![Optimization](assets/academy/advanced/optimization.svg) | ![Conformal calibration](assets/academy/advanced/conformal.svg) |
+
+[Advanced visual atlas](assets/academy/advanced/README.md) · [Research checklist](research/CHECKLIST.md)
 
 ## What you will learn
 Start with a constant baseline and ordinary least squares, then progress through optimization, regularization, diagnostics, GLMs, nonlinear and ensemble models, uncertainty, and time-aware evaluation. Logistic regression is included as a classification companion. This is a structured learning collection, not a claim that every statistical regression method is covered.
@@ -107,6 +121,7 @@ All original material is retained:
 
 ## Repository map
 - `math/`, `applied/`, `research/`: ordered advanced tracks
+- `advanced/`: 15 families, 90 executable stress-test notebooks
 - `START_HERE.md`: learning path and schedules
 - `notebooks/`: orientation and numbered core course
 - `docs/`: chapter reading guides and bibliography

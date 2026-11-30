@@ -30,12 +30,15 @@ From the repository root:
 python -m pytest -q
 python scripts/validate_course.py --execute --save
 python scripts/validate_academy.py --execute --save
+# One advanced family, or all 90 labs:
+python scripts/validate_advanced.py --family 01 --execute --save
+python scripts/validate_advanced.py --execute --save
 python scripts/generate_visuals.py
 python scripts/generate_academy_visuals.py
 python scripts/benchmark_research.py --output .course-output/benchmark
 ```
 
-Results are written under ignored .course-output or generated asset folders. CI publishes executed notebooks and numerical outputs as downloadable artifacts.
+Results are written under ignored .course-output or generated asset folders. CI runs advanced labs in three shards and publishes executed notebooks and numerical outputs as downloadable artifacts.
 
 ## Common problems
 
