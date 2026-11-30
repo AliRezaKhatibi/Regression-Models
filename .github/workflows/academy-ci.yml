@@ -1,0 +1,29 @@
+name: Academy checks
+on:
+  push:
+    branches: [main, "upgrade/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  academy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements-course.txt
+      - run: python -m pytest -q
+      - run: python scripts/validate_academy.py --execute --save
+      - run: python scripts/benchmark_research.py --dataset diabetes --output .course-output/benchmark
+      - run: python examples/real_data_diagnostics.py
+      - run: python scripts/generate_academy_visuals.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: academy-executed-notebooks-and-research
+          path: |
+            .course-output/academy/
+            .course-output/benchmark/
+            assets/academy/generated/
+          include-hidden-files: true

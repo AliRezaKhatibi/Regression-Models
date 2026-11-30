@@ -8,7 +8,8 @@ parser=argparse.ArgumentParser()
 parser.add_argument("--execute",action="store_true")
 parser.add_argument("--save",action="store_true")
 args=parser.parse_args()
-paths=sorted((root/"notebooks").glob("*.ipynb"))
+paths=sorted((root/"notebooks").glob("[0-9][0-9]_*.ipynb"))
+paths=[p for p in paths if not p.name.startswith("00_")]
 assert len(paths)==18
 for path in paths:
     nb=nbformat.read(path,as_version=4); nbformat.validate(nb)

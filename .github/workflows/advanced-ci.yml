@@ -1,0 +1,30 @@
+name: Advanced laboratory checks
+on:
+  push:
+    branches: [main, "upgrade/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  labs:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements-course.txt
+      - run: python scripts/validate_advanced.py --shard ${{ matrix.shard }} --execute --save
+      - uses: actions/upload-artifact@v4
+        with:
+          name: advanced-executed-shard-${{ matrix.shard }}
+          path: .course-output/advanced/
+          include-hidden-files: true
