@@ -1,0 +1,40 @@
+name: Publish permanent synthetic data gallery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/publish-synthetic-gallery.yml", "scripts/publish_synthetic_gallery.py"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: publish-synthetic-gallery
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Retrieve original verified plot artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: synthetic-data-plots
+          run-id: 46388531186
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: .course-output/original-gallery
+      - name: Validate and publish original PNGs
+        run: python scripts/publish_synthetic_gallery.py --source .course-output/original-gallery
+      - name: Commit permanent assets and README links
+        run: |
+          git add assets/synthetic-atlas data/synthetic README.md
+          if git diff --cached --quiet; then
+            echo "Gallery already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: permanently store all 165 synthetic dataset PNGs"
+          git push origin HEAD:main
