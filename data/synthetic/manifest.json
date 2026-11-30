@@ -1,0 +1,4632 @@
+[
+  {
+    "id": "S001",
+    "family": "01_linear",
+    "name": "simple_positive",
+    "path": "01_linear/S001_simple_positive.csv",
+    "seed": 20261130,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2+3*x+N(0,0.5²)",
+    "notes": "OLS slope recovery",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S002",
+    "family": "01_linear",
+    "name": "simple_negative",
+    "path": "01_linear/S002_simple_negative.csv",
+    "seed": 20261131,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=5-2*x+N(0,1)",
+    "notes": "Negative relationship",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S003",
+    "family": "01_linear",
+    "name": "zero_signal",
+    "path": "01_linear/S003_zero_signal.csv",
+    "seed": 20261132,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=4+N(0,1)",
+    "notes": "Null control",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S004",
+    "family": "01_linear",
+    "name": "through_origin",
+    "path": "01_linear/S004_through_origin.csv",
+    "seed": 20261133,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=4*x+N(0,0.4²)",
+    "notes": "Intercept restriction",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S005",
+    "family": "01_linear",
+    "name": "multiple_additive",
+    "path": "01_linear/S005_multiple_additive.csv",
+    "seed": 20261134,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "w"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1+2*x-3*z+0.5*w+N(0,0.6²)",
+    "notes": "Multiple regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S006",
+    "family": "01_linear",
+    "name": "interaction",
+    "path": "01_linear/S006_interaction.csv",
+    "seed": 20261135,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2+x+z+3*x*z+N(0,0.5²)",
+    "notes": "Interaction terms",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S007",
+    "family": "01_linear",
+    "name": "binary_indicator",
+    "path": "01_linear/S007_binary_indicator.csv",
+    "seed": 20261136,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "indicator"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1+2*x+4*group+N(0,0.5²)",
+    "notes": "Indicator coding",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S008",
+    "family": "01_linear",
+    "name": "different_scales",
+    "path": "01_linear/S008_different_scales.csv",
+    "seed": 20261137,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1+0.002*x+40*z+N(0,0.5²)",
+    "notes": "Scaling and conditioning",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S009",
+    "family": "01_linear",
+    "name": "weak_signal",
+    "path": "01_linear/S009_weak_signal.csv",
+    "seed": 20261138,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=0.15*x+N(0,3²)",
+    "notes": "Low signal-to-noise",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S010",
+    "family": "01_linear",
+    "name": "offset",
+    "path": "01_linear/S010_offset.csv",
+    "seed": 20261139,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=10000+0.2*x+N(0,0.1²)",
+    "notes": "Intercept and numerical precision",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S011",
+    "family": "02_polynomial",
+    "name": "quadratic",
+    "path": "02_polynomial/S011_quadratic.csv",
+    "seed": 20261230,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1+2*x-0.7*x²+noise",
+    "notes": "Quadratic basis",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S012",
+    "family": "02_polynomial",
+    "name": "cubic",
+    "path": "02_polynomial/S012_cubic.csv",
+    "seed": 20261231,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x³-2*x+noise",
+    "notes": "Cubic basis",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S013",
+    "family": "02_polynomial",
+    "name": "quartic",
+    "path": "02_polynomial/S013_quartic.csv",
+    "seed": 20261232,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=0.15*x⁴-x²+noise",
+    "notes": "Quartic basis",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S014",
+    "family": "02_polynomial",
+    "name": "quintic",
+    "path": "02_polynomial/S014_quintic.csv",
+    "seed": 20261233,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=0.05*x⁵-0.5*x³+x+noise",
+    "notes": "Higher-order basis",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S015",
+    "family": "02_polynomial",
+    "name": "hinge",
+    "path": "02_polynomial/S015_hinge.csv",
+    "seed": 20261234,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1+x+3*max(x-0.5,0)+noise",
+    "notes": "Linear spline",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S016",
+    "family": "02_polynomial",
+    "name": "two_knots",
+    "path": "02_polynomial/S016_two_knots.csv",
+    "seed": 20261235,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+2*max(x+1,0)-3*max(x-1,0)+noise",
+    "notes": "Multiple spline knots",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S017",
+    "family": "02_polynomial",
+    "name": "absolute",
+    "path": "02_polynomial/S017_absolute.csv",
+    "seed": 20261236,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=abs(x)+noise",
+    "notes": "Nondifferentiable cusp",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S018",
+    "family": "02_polynomial",
+    "name": "step",
+    "path": "02_polynomial/S018_step.csv",
+    "seed": 20261237,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=3*I(x>0)+noise",
+    "notes": "Discontinuous response",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S019",
+    "family": "02_polynomial",
+    "name": "rbf_peak",
+    "path": "02_polynomial/S019_rbf_peak.csv",
+    "seed": 20261238,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=4*exp(-2*x²)+noise",
+    "notes": "Localized radial basis",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S020",
+    "family": "02_polynomial",
+    "name": "two_dim_surface",
+    "path": "02_polynomial/S020_two_dim_surface.csv",
+    "seed": 20261239,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x²+0.5*z²-x*z+noise",
+    "notes": "Polynomial surface",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S021",
+    "family": "03_nonlinear",
+    "name": "exponential_decay",
+    "path": "03_nonlinear/S021_exponential_decay.csv",
+    "seed": 20261330,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=5*exp(-0.7*x)+1+noise",
+    "notes": "Decay parameter fitting",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S022",
+    "family": "03_nonlinear",
+    "name": "exponential_growth",
+    "path": "03_nonlinear/S022_exponential_growth.csv",
+    "seed": 20261331,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=exp(0.5*x)+noise",
+    "notes": "Growth law",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S023",
+    "family": "03_nonlinear",
+    "name": "logarithmic",
+    "path": "03_nonlinear/S023_logarithmic.csv",
+    "seed": 20261332,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*log(1+x)+noise",
+    "notes": "Log response",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S024",
+    "family": "03_nonlinear",
+    "name": "power_law",
+    "path": "03_nonlinear/S024_power_law.csv",
+    "seed": 20261333,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=1.5*x^1.7+noise",
+    "notes": "Power law",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S025",
+    "family": "03_nonlinear",
+    "name": "saturation",
+    "path": "03_nonlinear/S025_saturation.csv",
+    "seed": 20261334,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=8*x/(1.5+x)+noise",
+    "notes": "Michaelis-Menten type",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S026",
+    "family": "03_nonlinear",
+    "name": "logistic_curve",
+    "path": "03_nonlinear/S026_logistic_curve.csv",
+    "seed": 20261335,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=10/(1+exp(-2*(x-2.5)))+noise",
+    "notes": "Continuous sigmoid regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S027",
+    "family": "03_nonlinear",
+    "name": "gompertz",
+    "path": "03_nonlinear/S027_gompertz.csv",
+    "seed": 20261336,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=10*exp(-exp(1.5-0.8*x))+noise",
+    "notes": "Asymmetric growth",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S028",
+    "family": "03_nonlinear",
+    "name": "sinusoid",
+    "path": "03_nonlinear/S028_sinusoid.csv",
+    "seed": 20261337,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=3*sin(2*x)+noise",
+    "notes": "Periodic regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S029",
+    "family": "03_nonlinear",
+    "name": "harmonics",
+    "path": "03_nonlinear/S029_harmonics.csv",
+    "seed": 20261338,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*sin(x)+sin(3*x)+noise",
+    "notes": "Multiple frequencies",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S030",
+    "family": "03_nonlinear",
+    "name": "damped_oscillation",
+    "path": "03_nonlinear/S030_damped_oscillation.csv",
+    "seed": 20261339,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=4*exp(-0.3*x)*cos(3*x)+noise",
+    "notes": "Damped oscillation",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S031",
+    "family": "04_noise",
+    "name": "low_gaussian",
+    "path": "04_noise/S031_low_gaussian.csv",
+    "seed": 20261430,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,0.1²)",
+    "notes": "Low noise",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S032",
+    "family": "04_noise",
+    "name": "high_gaussian",
+    "path": "04_noise/S032_high_gaussian.csv",
+    "seed": 20261431,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,5²)",
+    "notes": "High noise",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S033",
+    "family": "04_noise",
+    "name": "uniform_noise",
+    "path": "04_noise/S033_uniform_noise.csv",
+    "seed": 20261432,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+U(-2,2)",
+    "notes": "Bounded errors",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S034",
+    "family": "04_noise",
+    "name": "laplace_noise",
+    "path": "04_noise/S034_laplace_noise.csv",
+    "seed": 20261433,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+Laplace(0,1)",
+    "notes": "Heavy exponential tails",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S035",
+    "family": "04_noise",
+    "name": "student_t3",
+    "path": "04_noise/S035_student_t3.csv",
+    "seed": 20261434,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+t(3)",
+    "notes": "Heavy tails",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S036",
+    "family": "04_noise",
+    "name": "skewed_noise",
+    "path": "04_noise/S036_skewed_noise.csv",
+    "seed": 20261435,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+Exp(1)-1",
+    "notes": "Right-skewed errors",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S037",
+    "family": "04_noise",
+    "name": "linear_hetero",
+    "path": "04_noise/S037_linear_hetero.csv",
+    "seed": 20261436,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,(0.2+abs(x))²)",
+    "notes": "Fan-shaped residuals",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S038",
+    "family": "04_noise",
+    "name": "quadratic_hetero",
+    "path": "04_noise/S038_quadratic_hetero.csv",
+    "seed": 20261437,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,(0.2+x²)²)",
+    "notes": "Nonlinear variance",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S039",
+    "family": "04_noise",
+    "name": "mixture_noise",
+    "path": "04_noise/S039_mixture_noise.csv",
+    "seed": 20261438,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+mixture of N(0,0.3²) and N(0,5²)",
+    "notes": "Contaminated noise",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S040",
+    "family": "04_noise",
+    "name": "multiplicative",
+    "path": "04_noise/S040_multiplicative.csv",
+    "seed": 20261439,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "y=exp(0.4*x+N(0,0.5²))",
+    "notes": "Lognormal multiplicative error",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S041",
+    "family": "05_robust",
+    "name": "vertical_positive",
+    "path": "05_robust/S041_vertical_positive.csv",
+    "seed": 20261530,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training responses shifted +15",
+    "notes": "Vertical outliers",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S042",
+    "family": "05_robust",
+    "name": "vertical_negative",
+    "path": "05_robust/S042_vertical_negative.csv",
+    "seed": 20261531,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training responses shifted -15",
+    "notes": "Asymmetric contamination",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S043",
+    "family": "05_robust",
+    "name": "two_sided",
+    "path": "05_robust/S043_two_sided.csv",
+    "seed": 20261532,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training responses shifted ±15",
+    "notes": "Two-sided outliers",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S044",
+    "family": "05_robust",
+    "name": "good_leverage",
+    "path": "05_robust/S044_good_leverage.csv",
+    "seed": 20261533,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training x values at ±12, follow trend",
+    "notes": "Good leverage",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S045",
+    "family": "05_robust",
+    "name": "bad_leverage",
+    "path": "05_robust/S045_bad_leverage.csv",
+    "seed": 20261534,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training x values at ±12, reverse trend",
+    "notes": "Bad leverage",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S046",
+    "family": "05_robust",
+    "name": "cluster_outliers",
+    "path": "05_robust/S046_cluster_outliers.csv",
+    "seed": 20261535,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Training cluster near x=1, y shifted +10",
+    "notes": "Cluster contamination",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S047",
+    "family": "05_robust",
+    "name": "rare_extreme",
+    "path": "05_robust/S047_rare_extreme.csv",
+    "seed": 20261536,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "1% training responses shifted +100",
+    "notes": "Rare extreme values",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S048",
+    "family": "05_robust",
+    "name": "label_swap",
+    "path": "05_robust/S048_label_swap.csv",
+    "seed": 20261537,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% training responses replaced by unrelated draws",
+    "notes": "Corrupted labels",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S049",
+    "family": "05_robust",
+    "name": "truncated_target",
+    "path": "05_robust/S049_truncated_target.csv",
+    "seed": 20261538,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=clip(2*x+noise,-2,2)",
+    "notes": "Censoring/clipping",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S050",
+    "family": "05_robust",
+    "name": "quantized_target",
+    "path": "05_robust/S050_quantized_target.csv",
+    "seed": 20261539,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=round(2*x+noise)",
+    "notes": "Measurement rounding",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S051",
+    "family": "06_dimension",
+    "name": "sparse_10",
+    "path": "06_dimension/S051_sparse_10.csv",
+    "seed": 20261630,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10 predictors; first 2 active",
+    "notes": "Sparse coefficients",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S052",
+    "family": "06_dimension",
+    "name": "sparse_30",
+    "path": "06_dimension/S052_sparse_30.csv",
+    "seed": 20261631,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20",
+      "x21",
+      "x22",
+      "x23",
+      "x24",
+      "x25",
+      "x26",
+      "x27",
+      "x28",
+      "x29",
+      "x30"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "30 predictors; first 3 active",
+    "notes": "Feature selection",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S053",
+    "family": "06_dimension",
+    "name": "dense_12",
+    "path": "06_dimension/S053_dense_12.csv",
+    "seed": 20261632,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "12 active predictors",
+    "notes": "Dense signal",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S054",
+    "family": "06_dimension",
+    "name": "p_gt_n",
+    "path": "06_dimension/S054_p_gt_n.csv",
+    "seed": 20261633,
+    "rows": 48,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20",
+      "x21",
+      "x22",
+      "x23",
+      "x24",
+      "x25",
+      "x26",
+      "x27",
+      "x28",
+      "x29",
+      "x30",
+      "x31",
+      "x32",
+      "x33",
+      "x34",
+      "x35",
+      "x36",
+      "x37",
+      "x38",
+      "x39",
+      "x40",
+      "x41",
+      "x42",
+      "x43",
+      "x44",
+      "x45",
+      "x46",
+      "x47",
+      "x48",
+      "x49",
+      "x50",
+      "x51",
+      "x52",
+      "x53",
+      "x54",
+      "x55",
+      "x56",
+      "x57",
+      "x58",
+      "x59",
+      "x60",
+      "x61",
+      "x62",
+      "x63",
+      "x64",
+      "x65",
+      "x66",
+      "x67",
+      "x68",
+      "x69",
+      "x70",
+      "x71",
+      "x72",
+      "x73",
+      "x74",
+      "x75",
+      "x76",
+      "x77",
+      "x78",
+      "x79",
+      "x80"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "80 predictors; 48 total rows",
+    "notes": "Underdetermined design",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 31,
+      "validation": 7,
+      "test": 10
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S055",
+    "family": "06_dimension",
+    "name": "correlated_10",
+    "path": "06_dimension/S055_correlated_10.csv",
+    "seed": 20261634,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10 predictors with shared factor, rho=.95",
+    "notes": "Multicollinearity",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S056",
+    "family": "06_dimension",
+    "name": "duplicate_feature",
+    "path": "06_dimension/S056_duplicate_feature.csv",
+    "seed": 20261635,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "x2=x1 exactly",
+    "notes": "Rank deficiency",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S057",
+    "family": "06_dimension",
+    "name": "near_duplicate",
+    "path": "06_dimension/S057_near_duplicate.csv",
+    "seed": 20261636,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "x2=x1+0.0001*noise",
+    "notes": "Near singularity",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S058",
+    "family": "06_dimension",
+    "name": "irrelevant_features",
+    "path": "06_dimension/S058_irrelevant_features.csv",
+    "seed": 20261637,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "2 relevant and 18 nuisance predictors",
+    "notes": "Noise features",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S059",
+    "family": "06_dimension",
+    "name": "latent_factors",
+    "path": "06_dimension/S059_latent_factors.csv",
+    "seed": 20261638,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "20 predictors from 3 latent factors; target depends on factors",
+    "notes": "Principal-component regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S060",
+    "family": "06_dimension",
+    "name": "anisotropic",
+    "path": "06_dimension/S060_anisotropic.csv",
+    "seed": 20261639,
+    "rows": 160,
+    "feature_columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "12 features scaled across 10^-3 to 10^3",
+    "notes": "Scaling effects",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S061",
+    "family": "07_counts",
+    "name": "poisson_log",
+    "path": "07_counts/S061_poisson_log.csv",
+    "seed": 20261730,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(exp(0.5+0.7*x))",
+    "notes": "Poisson regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S062",
+    "family": "07_counts",
+    "name": "poisson_two_features",
+    "path": "07_counts/S062_poisson_two_features.csv",
+    "seed": 20261731,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(exp(0.3+0.5*x-0.4*z))",
+    "notes": "Multiple log link",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S063",
+    "family": "07_counts",
+    "name": "low_rate",
+    "path": "07_counts/S063_low_rate.csv",
+    "seed": 20261732,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(exp(-2+0.5*x))",
+    "notes": "Many zeros",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S064",
+    "family": "07_counts",
+    "name": "high_rate",
+    "path": "07_counts/S064_high_rate.csv",
+    "seed": 20261733,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(exp(3+0.3*x))",
+    "notes": "High counts",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S065",
+    "family": "07_counts",
+    "name": "overdispersion",
+    "path": "07_counts/S065_overdispersion.csv",
+    "seed": 20261734,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(mu*Gamma(shape=2,scale=.5))",
+    "notes": "Negative-binomial-like mixture",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S066",
+    "family": "07_counts",
+    "name": "strong_overdispersion",
+    "path": "07_counts/S066_strong_overdispersion.csv",
+    "seed": 20261735,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(mu*Gamma(shape=.4,scale=2.5))",
+    "notes": "Strong overdispersion",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S067",
+    "family": "07_counts",
+    "name": "zero_inflation",
+    "path": "07_counts/S067_zero_inflation.csv",
+    "seed": 20261736,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "30% structural zeros plus Poisson",
+    "notes": "Zero-inflated count model",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S068",
+    "family": "07_counts",
+    "name": "hurdle",
+    "path": "07_counts/S068_hurdle.csv",
+    "seed": 20261737,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Bernoulli(logistic(x)) times (1+Poisson(mu))",
+    "notes": "Hurdle counts",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S069",
+    "family": "07_counts",
+    "name": "exposure",
+    "path": "07_counts/S069_exposure.csv",
+    "seed": 20261738,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "exposure"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Poisson(exposure*exp(.2+.5*x))",
+    "notes": "Log exposure offset",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S070",
+    "family": "07_counts",
+    "name": "capped_count",
+    "path": "07_counts/S070_capped_count.csv",
+    "seed": 20261739,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "min(Poisson(mu),4)",
+    "notes": "Censored counts",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S071",
+    "family": "08_positive",
+    "name": "gamma_shape2",
+    "path": "08_positive/S071_gamma_shape2.csv",
+    "seed": 20261830,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Gamma(2,mu/2)",
+    "notes": "Gamma GLM",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S072",
+    "family": "08_positive",
+    "name": "gamma_shape05",
+    "path": "08_positive/S072_gamma_shape05.csv",
+    "seed": 20261831,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Gamma(.5,mu/.5)",
+    "notes": "Highly skewed positive",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S073",
+    "family": "08_positive",
+    "name": "gamma_shape10",
+    "path": "08_positive/S073_gamma_shape10.csv",
+    "seed": 20261832,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Gamma(10,mu/10)",
+    "notes": "Lower dispersion",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S074",
+    "family": "08_positive",
+    "name": "lognormal",
+    "path": "08_positive/S074_lognormal.csv",
+    "seed": 20261833,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "exp(.5+.6*x+.5*N(0,1))",
+    "notes": "Lognormal regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S075",
+    "family": "08_positive",
+    "name": "exponential",
+    "path": "08_positive/S075_exponential.csv",
+    "seed": 20261834,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Exp(mean=mu)",
+    "notes": "Waiting time",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S076",
+    "family": "08_positive",
+    "name": "weibull",
+    "path": "08_positive/S076_weibull.csv",
+    "seed": 20261835,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "mu*(-log(U))^(1/1.5)",
+    "notes": "Weibull positive duration",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S077",
+    "family": "08_positive",
+    "name": "inverse_gaussian",
+    "path": "08_positive/S077_inverse_gaussian.csv",
+    "seed": 20261836,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Inverse Gaussian(mean=mu,shape=3)",
+    "notes": "Positive skewed GLM",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S078",
+    "family": "08_positive",
+    "name": "compound",
+    "path": "08_positive/S078_compound.csv",
+    "seed": 20261837,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative",
+    "mechanism": "Sum of Poisson(mu) exponential severities",
+    "notes": "Tweedie-like compound",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S079",
+    "family": "08_positive",
+    "name": "two_part",
+    "path": "08_positive/S079_two_part.csv",
+    "seed": 20261838,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative",
+    "mechanism": "Bernoulli(logistic(x))*Gamma(2,mu/2)",
+    "notes": "Semicontinuous hurdle",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S080",
+    "family": "08_positive",
+    "name": "bounded_fraction",
+    "path": "08_positive/S080_bounded_fraction.csv",
+    "seed": 20261839,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "unit_interval",
+    "mechanism": "Beta(a=mu*8,b=(1-mu)*8), mu=logistic(x)",
+    "notes": "Fractional/beta regression",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S081",
+    "family": "09_quantiles",
+    "name": "homogeneous",
+    "path": "09_quantiles/S081_homogeneous.csv",
+    "seed": 20261930,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,1)",
+    "notes": "Constant quantile spread",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S082",
+    "family": "09_quantiles",
+    "name": "heterogeneous",
+    "path": "09_quantiles/S082_heterogeneous.csv",
+    "seed": 20261931,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+N(0,(.2+abs(x))²)",
+    "notes": "Varying spread",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S083",
+    "family": "09_quantiles",
+    "name": "asymmetric",
+    "path": "09_quantiles/S083_asymmetric.csv",
+    "seed": 20261932,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+Exp(1+abs(x))",
+    "notes": "Asymmetric intervals",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S084",
+    "family": "09_quantiles",
+    "name": "bimodal",
+    "path": "09_quantiles/S084_bimodal.csv",
+    "seed": 20261933,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+choice(-3,3)+N(0,.4²)",
+    "notes": "Multimodal response",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S085",
+    "family": "09_quantiles",
+    "name": "conditional_mixture",
+    "path": "09_quantiles/S085_conditional_mixture.csv",
+    "seed": 20261934,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+3*Bernoulli(logistic(2*x))+noise",
+    "notes": "Changing mixture weight",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S086",
+    "family": "09_quantiles",
+    "name": "varying_tail",
+    "path": "09_quantiles/S086_varying_tail.csv",
+    "seed": 20261935,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+t(3)*(0.3+abs(x))",
+    "notes": "Heavy conditional tails",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S087",
+    "family": "09_quantiles",
+    "name": "floor",
+    "path": "09_quantiles/S087_floor.csv",
+    "seed": 20261936,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=max(0,2*x+noise)",
+    "notes": "Lower-bound censoring",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S088",
+    "family": "09_quantiles",
+    "name": "ceiling",
+    "path": "09_quantiles/S088_ceiling.csv",
+    "seed": 20261937,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=min(3,2*x+noise)",
+    "notes": "Upper-bound censoring",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S089",
+    "family": "09_quantiles",
+    "name": "quantile_crossing_lab",
+    "path": "09_quantiles/S089_quantile_crossing_lab.csv",
+    "seed": 20261938,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=sin(x)+N(0,(.4+.4*x²)²)",
+    "notes": "Nonlinear conditional quantiles",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S090",
+    "family": "09_quantiles",
+    "name": "rare_tail",
+    "path": "09_quantiles/S090_rare_tail.csv",
+    "seed": 20261939,
+    "rows": 160,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y=x+Exp(1)*I(U<.08)*10+noise",
+    "notes": "Upper-tail risk",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S091",
+    "family": "10_tabular",
+    "name": "housing",
+    "path": "10_tabular/S091_housing.csv",
+    "seed": 20262030,
+    "rows": 160,
+    "feature_columns": [
+      "area",
+      "age",
+      "zone"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Price=50+2.5*area-1.2*age+zone effect+noise",
+    "notes": "Synthetic property prices",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S092",
+    "family": "10_tabular",
+    "name": "salary",
+    "path": "10_tabular/S092_salary.csv",
+    "seed": 20262031,
+    "rows": 160,
+    "feature_columns": [
+      "experience",
+      "education"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Salary=20+3*experience+education effect+noise",
+    "notes": "Synthetic salary",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S093",
+    "family": "10_tabular",
+    "name": "energy",
+    "path": "10_tabular/S093_energy.csv",
+    "seed": 20262032,
+    "rows": 160,
+    "feature_columns": [
+      "area",
+      "occupants",
+      "temp"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Energy=20+0.8*area+3*occupants+0.6*abs(temp-20)+noise",
+    "notes": "Synthetic energy consumption",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S094",
+    "family": "10_tabular",
+    "name": "vehicle",
+    "path": "10_tabular/S094_vehicle.csv",
+    "seed": 20262033,
+    "rows": 160,
+    "feature_columns": [
+      "age",
+      "mileage",
+      "brand"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Price=35-1.5*age-.00008*mileage+brand effect+noise",
+    "notes": "Synthetic resale",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S095",
+    "family": "10_tabular",
+    "name": "crop",
+    "path": "10_tabular/S095_crop.csv",
+    "seed": 20262034,
+    "rows": 160,
+    "feature_columns": [
+      "rain",
+      "fertilizer",
+      "temp"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Yield=2+.04*rain+.03*fertilizer-.002*(temp-25)^2+noise",
+    "notes": "Synthetic yield",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S096",
+    "family": "10_tabular",
+    "name": "manufacturing",
+    "path": "10_tabular/S096_manufacturing.csv",
+    "seed": 20262035,
+    "rows": 160,
+    "feature_columns": [
+      "temperature",
+      "pressure",
+      "material"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Strength=40+0.7*temperature-0.2*pressure+material effect+noise",
+    "notes": "Synthetic material strength",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S097",
+    "family": "10_tabular",
+    "name": "delivery",
+    "path": "10_tabular/S097_delivery.csv",
+    "seed": 20262036,
+    "rows": 160,
+    "feature_columns": [
+      "distance",
+      "traffic"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Minutes=8+2*distance+traffic effect+noise",
+    "notes": "Synthetic delivery duration",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S098",
+    "family": "10_tabular",
+    "name": "retail",
+    "path": "10_tabular/S098_retail.csv",
+    "seed": 20262037,
+    "rows": 160,
+    "feature_columns": [
+      "price",
+      "promotion",
+      "season"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Demand=100-3*price+20*promotion+season effect+noise",
+    "notes": "Synthetic retail demand",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S099",
+    "family": "10_tabular",
+    "name": "battery",
+    "path": "10_tabular/S099_battery.csv",
+    "seed": 20262038,
+    "rows": 160,
+    "feature_columns": [
+      "capacity",
+      "speed",
+      "temp"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Range=4*capacity-0.6*speed-0.2*abs(temp-20)+noise",
+    "notes": "Synthetic range",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S100",
+    "family": "10_tabular",
+    "name": "education",
+    "path": "10_tabular/S100_education.csv",
+    "seed": 20262039,
+    "rows": 160,
+    "feature_columns": [
+      "study",
+      "attendance",
+      "course"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Score=35+4*study+0.2*attendance+course effect+noise",
+    "notes": "Synthetic score",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S101",
+    "family": "11_missing",
+    "name": "mcar10",
+    "path": "11_missing/S101_mcar10.csv",
+    "seed": 20262130,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "10% independent feature missingness",
+    "notes": "MCAR",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 11,
+    "synthetic": true
+  },
+  {
+    "id": "S102",
+    "family": "11_missing",
+    "name": "mcar40",
+    "path": "11_missing/S102_mcar40.csv",
+    "seed": 20262131,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "40% independent feature missingness",
+    "notes": "High MCAR",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 63,
+    "synthetic": true
+  },
+  {
+    "id": "S103",
+    "family": "11_missing",
+    "name": "mar",
+    "path": "11_missing/S103_mar.csv",
+    "seed": 20262132,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "x missing with probability logistic(z)",
+    "notes": "MAR mechanism",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 79,
+    "synthetic": true
+  },
+  {
+    "id": "S104",
+    "family": "11_missing",
+    "name": "mnar",
+    "path": "11_missing/S104_mnar.csv",
+    "seed": 20262133,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "x missing with probability logistic(x)",
+    "notes": "MNAR mechanism",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 73,
+    "synthetic": true
+  },
+  {
+    "id": "S105",
+    "family": "11_missing",
+    "name": "block_missing",
+    "path": "11_missing/S105_block_missing.csv",
+    "seed": 20262134,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "x and z jointly absent for 20% rows",
+    "notes": "Block missingness",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 50,
+    "synthetic": true
+  },
+  {
+    "id": "S106",
+    "family": "11_missing",
+    "name": "measurement_error",
+    "path": "11_missing/S106_measurement_error.csv",
+    "seed": 20262135,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Observed x=true_x+N(0,1)",
+    "notes": "Errors in variables",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S107",
+    "family": "11_missing",
+    "name": "biased_measurement",
+    "path": "11_missing/S107_biased_measurement.csv",
+    "seed": 20262136,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Observed x=true_x+1 for sensor B",
+    "notes": "Systematic sensor bias",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S108",
+    "family": "11_missing",
+    "name": "feature_rounding",
+    "path": "11_missing/S108_feature_rounding.csv",
+    "seed": 20262137,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Observed x rounded to integer",
+    "notes": "Coarse measurements",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S109",
+    "family": "11_missing",
+    "name": "unknown_category",
+    "path": "11_missing/S109_unknown_category.csv",
+    "seed": 20262138,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test-only category C",
+    "notes": "Unseen category",
+    "split_policy": "unseen_test_category",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S110",
+    "family": "11_missing",
+    "name": "missing_category",
+    "path": "11_missing/S110_missing_category.csv",
+    "seed": 20262139,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "20% category values missing",
+    "notes": "Categorical imputation",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 35,
+    "synthetic": true
+  },
+  {
+    "id": "S111",
+    "family": "12_grouped",
+    "name": "random_intercept",
+    "path": "12_grouped/S111_random_intercept.csv",
+    "seed": 20262230,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=1+2*x+u_group+noise",
+    "notes": "Random intercept",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S112",
+    "family": "12_grouped",
+    "name": "random_slope",
+    "path": "12_grouped/S112_random_slope.csv",
+    "seed": 20262231,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=1+(2+u_group)*x+noise",
+    "notes": "Random slope",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S113",
+    "family": "12_grouped",
+    "name": "both",
+    "path": "12_grouped/S113_both.csv",
+    "seed": 20262232,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=1+u_group+(2+v_group)*x+noise",
+    "notes": "Mixed effects",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S114",
+    "family": "12_grouped",
+    "name": "unequal_groups",
+    "path": "12_grouped/S114_unequal_groups.csv",
+    "seed": 20262233,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "Random intercept; unequal group sizes",
+    "notes": "Cluster imbalance",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 94,
+      "validation": 57,
+      "test": 89
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S115",
+    "family": "12_grouped",
+    "name": "group_confounding",
+    "path": "12_grouped/S115_group_confounding.csv",
+    "seed": 20262234,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "x shifted by group effect; y=2*x+u_group+noise",
+    "notes": "Group confounding",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S116",
+    "family": "12_grouped",
+    "name": "within_between",
+    "path": "12_grouped/S116_within_between.csv",
+    "seed": 20262235,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=2*(x-group_mean)+4*group_mean+noise",
+    "notes": "Within/between effects",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S117",
+    "family": "12_grouped",
+    "name": "nested_sites",
+    "path": "12_grouped/S117_nested_sites.csv",
+    "seed": 20262236,
+    "rows": 240,
+    "feature_columns": [
+      "x",
+      "site"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+site effect+group effect+noise",
+    "notes": "Nested hierarchy",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S118",
+    "family": "12_grouped",
+    "name": "group_hetero",
+    "path": "12_grouped/S118_group_hetero.csv",
+    "seed": 20262237,
+    "rows": 240,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=2*x+group effect+group-dependent noise",
+    "notes": "Group variance",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S119",
+    "family": "12_grouped",
+    "name": "fingerprints",
+    "path": "12_grouped/S119_fingerprints.csv",
+    "seed": 20262238,
+    "rows": 240,
+    "feature_columns": [
+      "x",
+      "z",
+      "w"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=group effect+noise; features identify group",
+    "notes": "Group leakage stress",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S120",
+    "family": "12_grouped",
+    "name": "repeated_measure",
+    "path": "12_grouped/S120_repeated_measure.csv",
+    "seed": 20262239,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split",
+      "group_id"
+    ],
+    "support": "real",
+    "mechanism": "y=1+0.5*time+group effect+noise",
+    "notes": "Repeated measurements",
+    "split_policy": "group_disjoint",
+    "split_counts": {
+      "train": 150,
+      "validation": 40,
+      "test": 50
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S121",
+    "family": "13_time",
+    "name": "trend",
+    "path": "13_time/S121_trend.csv",
+    "seed": 20262330,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.04*t+noise",
+    "notes": "Linear trend",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S122",
+    "family": "13_time",
+    "name": "seasonal",
+    "path": "13_time/S122_seasonal.csv",
+    "seed": 20262331,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=3*sin(2*pi*t/12)+noise",
+    "notes": "Seasonal signal",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S123",
+    "family": "13_time",
+    "name": "trend_season",
+    "path": "13_time/S123_trend_season.csv",
+    "seed": 20262332,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.03*t+2*sin(2*pi*t/12)+noise",
+    "notes": "Trend and season",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S124",
+    "family": "13_time",
+    "name": "ar1",
+    "path": "13_time/S124_ar1.csv",
+    "seed": 20262333,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.8*y_(t-1)+noise",
+    "notes": "AR(1)",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S125",
+    "family": "13_time",
+    "name": "ar2",
+    "path": "13_time/S125_ar2.csv",
+    "seed": 20262334,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.6*y_(t-1)-.3*y_(t-2)+noise",
+    "notes": "AR(2)",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S126",
+    "family": "13_time",
+    "name": "random_walk",
+    "path": "13_time/S126_random_walk.csv",
+    "seed": 20262335,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=y_(t-1)+noise",
+    "notes": "Nonstationarity",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S127",
+    "family": "13_time",
+    "name": "mean_reversion",
+    "path": "13_time/S127_mean_reversion.csv",
+    "seed": 20262336,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=5+.6*(y_(t-1)-5)+noise",
+    "notes": "Mean reversion",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S128",
+    "family": "13_time",
+    "name": "structural_break",
+    "path": "13_time/S128_structural_break.csv",
+    "seed": 20262337,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.03*t+4*I(t>=test_start)+noise",
+    "notes": "Regime change",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S129",
+    "family": "13_time",
+    "name": "variance_break",
+    "path": "13_time/S129_variance_break.csv",
+    "seed": 20262338,
+    "rows": 240,
+    "feature_columns": [
+      "time"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Noise increases at test_start",
+    "notes": "Variance drift",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S130",
+    "family": "13_time",
+    "name": "exogenous",
+    "path": "13_time/S130_exogenous.csv",
+    "seed": 20262339,
+    "rows": 240,
+    "feature_columns": [
+      "time",
+      "known_x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y_t=.5*y_(t-1)+2*known_x_t+noise",
+    "notes": "Known exogenous input",
+    "split_policy": "chronological",
+    "split_counts": {
+      "train": 156,
+      "validation": 36,
+      "test": 48
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S131",
+    "family": "14_shift",
+    "name": "range_shift",
+    "path": "14_shift/S131_range_shift.csv",
+    "seed": 20262430,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Training x in [-1,1], test x in [2,4]; y=2*x+noise",
+    "notes": "Extrapolation",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S132",
+    "family": "14_shift",
+    "name": "mean_shift",
+    "path": "14_shift/S132_mean_shift.csv",
+    "seed": 20262431,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test x shifted +2; invariant linear relationship",
+    "notes": "Covariate shift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S133",
+    "family": "14_shift",
+    "name": "scale_shift",
+    "path": "14_shift/S133_scale_shift.csv",
+    "seed": 20262432,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test x variance quadruples; same relationship",
+    "notes": "Scale shift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S134",
+    "family": "14_shift",
+    "name": "slope_shift",
+    "path": "14_shift/S134_slope_shift.csv",
+    "seed": 20262433,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test slope changes from 2 to -1",
+    "notes": "Concept drift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S135",
+    "family": "14_shift",
+    "name": "intercept_shift",
+    "path": "14_shift/S135_intercept_shift.csv",
+    "seed": 20262434,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test intercept increases 5",
+    "notes": "Label mechanism drift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S136",
+    "family": "14_shift",
+    "name": "noise_shift",
+    "path": "14_shift/S136_noise_shift.csv",
+    "seed": 20262435,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test noise increases from .5 to 3",
+    "notes": "Uncertainty shift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S137",
+    "family": "14_shift",
+    "name": "nonlinear_extrap",
+    "path": "14_shift/S137_nonlinear_extrap.csv",
+    "seed": 20262436,
+    "rows": 200,
+    "feature_columns": [
+      "x"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Training x in [-1,1], test x in [2,4]; y=x²+noise",
+    "notes": "Nonlinear extrapolation",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S138",
+    "family": "14_shift",
+    "name": "missing_shift",
+    "path": "14_shift/S138_missing_shift.csv",
+    "seed": 20262437,
+    "rows": 200,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Test feature missingness increases to 50%",
+    "notes": "Missingness drift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 28,
+    "synthetic": true
+  },
+  {
+    "id": "S139",
+    "family": "14_shift",
+    "name": "category_shift",
+    "path": "14_shift/S139_category_shift.csv",
+    "seed": 20262438,
+    "rows": 200,
+    "feature_columns": [
+      "x",
+      "category"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Category C appears only in test",
+    "notes": "Category drift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S140",
+    "family": "14_shift",
+    "name": "correlation_shift",
+    "path": "14_shift/S140_correlation_shift.csv",
+    "seed": 20262439,
+    "rows": 200,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Train z≈x; test z≈-x; target=2*x+z+noise",
+    "notes": "Correlation shift",
+    "split_policy": "intentional_test_shift",
+    "split_counts": {
+      "train": 130,
+      "validation": 30,
+      "test": 40
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S141",
+    "family": "15_multioutput",
+    "name": "shared_linear",
+    "path": "15_multioutput/S141_shared_linear.csv",
+    "seed": 20262530,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=2*x+z; y2=x+2*z; independent noise",
+    "notes": "Shared linear features",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S142",
+    "family": "15_multioutput",
+    "name": "opposite",
+    "path": "15_multioutput/S142_opposite.csv",
+    "seed": 20262531,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=2*x; y2=-2*x; independent noise",
+    "notes": "Antagonistic tasks",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S143",
+    "family": "15_multioutput",
+    "name": "different_scales",
+    "path": "15_multioutput/S143_different_scales.csv",
+    "seed": 20262532,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=x+noise; y2=1000*z+large noise",
+    "notes": "Target scale imbalance",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S144",
+    "family": "15_multioutput",
+    "name": "correlated_errors",
+    "path": "15_multioutput/S144_correlated_errors.csv",
+    "seed": 20262533,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Both targets share noise term",
+    "notes": "Correlated residuals",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S145",
+    "family": "15_multioutput",
+    "name": "nonlinear_pair",
+    "path": "15_multioutput/S145_nonlinear_pair.csv",
+    "seed": 20262534,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=sin(x); y2=z²",
+    "notes": "Nonlinear outputs",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S146",
+    "family": "15_multioutput",
+    "name": "three_outputs",
+    "path": "15_multioutput/S146_three_outputs.csv",
+    "seed": 20262535,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2",
+      "y3"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=x; y2=z; y3=x*z",
+    "notes": "Three targets",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S147",
+    "family": "15_multioutput",
+    "name": "latent_shared",
+    "path": "15_multioutput/S147_latent_shared.csv",
+    "seed": 20262536,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "Both outputs share hidden factor x+z",
+    "notes": "Shared representation",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S148",
+    "family": "15_multioutput",
+    "name": "mixed_difficulty",
+    "path": "15_multioutput/S148_mixed_difficulty.csv",
+    "seed": 20262537,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "real",
+    "mechanism": "y1=2*x+small noise; y2=z+large noise",
+    "notes": "Unequal task difficulty",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S149",
+    "family": "15_multioutput",
+    "name": "positive_pair",
+    "path": "15_multioutput/S149_positive_pair.csv",
+    "seed": 20262538,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "positive",
+    "mechanism": "Both targets lognormal positive",
+    "notes": "Positive outputs",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  },
+  {
+    "id": "S150",
+    "family": "15_multioutput",
+    "name": "count_pair",
+    "path": "15_multioutput/S150_count_pair.csv",
+    "seed": 20262539,
+    "rows": 160,
+    "feature_columns": [
+      "x",
+      "z"
+    ],
+    "target_columns": [
+      "y1",
+      "y2"
+    ],
+    "metadata_columns": [
+      "row_id",
+      "split"
+    ],
+    "support": "nonnegative_integer",
+    "mechanism": "Two correlated Poisson counts via common component",
+    "notes": "Multivariate counts",
+    "split_policy": "independent_generation_order",
+    "split_counts": {
+      "train": 104,
+      "validation": 24,
+      "test": 32
+    },
+    "missing_feature_values": 0,
+    "synthetic": true
+  }
+]
