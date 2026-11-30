@@ -16,3 +16,69 @@ All files are generated, not observations of real people or systems. Exclude met
 | S098 | [retail](S098_retail.csv) | Demand=100-3*price+20*promotion+season effect+noise | Synthetic retail demand | 160 |
 | S099 | [battery](S099_battery.csv) | Range=4*capacity-0.6*speed-0.2*abs(temp-20)+noise | Synthetic range | 160 |
 | S100 | [education](S100_education.csv) | Score=35+4*study+0.2*attendance+course effect+noise | Synthetic score | 160 |
+
+<!-- SYNTHETIC_GALLERY:START -->
+## Dataset plots
+
+![Mixed-type practical tabular contact sheet](../../../assets/synthetic-atlas/10_tabular/contact_sheet.png)
+
+### S091 · housing
+
+[CSV](S091_housing.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S091.png)
+
+![S091 data plot](../../../assets/synthetic-atlas/10_tabular/S091.png)
+
+### S092 · salary
+
+[CSV](S092_salary.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S092.png)
+
+![S092 data plot](../../../assets/synthetic-atlas/10_tabular/S092.png)
+
+### S093 · energy
+
+[CSV](S093_energy.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S093.png)
+
+![S093 data plot](../../../assets/synthetic-atlas/10_tabular/S093.png)
+
+### S094 · vehicle
+
+[CSV](S094_vehicle.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S094.png)
+
+![S094 data plot](../../../assets/synthetic-atlas/10_tabular/S094.png)
+
+### S095 · crop
+
+[CSV](S095_crop.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S095.png)
+
+![S095 data plot](../../../assets/synthetic-atlas/10_tabular/S095.png)
+
+### S096 · manufacturing
+
+[CSV](S096_manufacturing.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S096.png)
+
+![S096 data plot](../../../assets/synthetic-atlas/10_tabular/S096.png)
+
+### S097 · delivery
+
+[CSV](S097_delivery.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S097.png)
+
+![S097 data plot](../../../assets/synthetic-atlas/10_tabular/S097.png)
+
+### S098 · retail
+
+[CSV](S098_retail.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S098.png)
+
+![S098 data plot](../../../assets/synthetic-atlas/10_tabular/S098.png)
+
+### S099 · battery
+
+[CSV](S099_battery.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S099.png)
+
+![S099 data plot](../../../assets/synthetic-atlas/10_tabular/S099.png)
+
+### S100 · education
+
+[CSV](S100_education.csv) · [Full PNG](../../../assets/synthetic-atlas/10_tabular/S100.png)
+
+![S100 data plot](../../../assets/synthetic-atlas/10_tabular/S100.png)
+<!-- SYNTHETIC_GALLERY:END -->

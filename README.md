@@ -141,3 +141,11 @@ All original material is retained:
 See [reading list](docs/references.md), [contribution guide](CONTRIBUTING.md), and the repository [license](LICENSE). The learning material is independently written; book text and figures are not reproduced.
 
 **Maintainer:** AliReza Khatibi
+
+<!-- SYNTHETIC_GALLERY:START -->
+## Synthetic data visual gallery
+
+[All 165 permanent PNG images](assets/synthetic-atlas/README.md) · [CSV catalog](data/synthetic/README.md)
+
+![Linear regression data examples](assets/synthetic-atlas/01_linear/contact_sheet.png)
+<!-- SYNTHETIC_GALLERY:END -->

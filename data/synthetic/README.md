@@ -71,3 +71,25 @@ The gallery generator writes 150 individual data-driven plots and 15 family cont
 Fixed splits are suitable for exercises, not definitive scientific conclusions. Multiple independent replications require different seeds and a prespecified experimental protocol. Do not tune on test scores. The synthetic generator stores no hidden oracle features in CSV; mechanisms are provided in the manifest and generator. Grouped, shifted and temporally dependent files are not IID row datasets. Rounding is six decimal places; tiny positive samples are subject to rounding. The data are covered by the repository license, and are intended for research and education.
 
 [Repository start](../../START_HERE.md) · [Advanced laboratories](../../advanced/README.md)
+
+<!-- SYNTHETIC_GALLERY:START -->
+## Permanent visual gallery
+
+[Browse all 165 PNGs](../../assets/synthetic-atlas/README.md). Each family page includes its contact sheet and ten individual plots.
+
+- [Linear and multivariate](01_linear/README.md) · [Contact sheet](../../assets/synthetic-atlas/01_linear/contact_sheet.png)
+- [Polynomials and nonlinear bases](02_polynomial/README.md) · [Contact sheet](../../assets/synthetic-atlas/02_polynomial/contact_sheet.png)
+- [Parametric nonlinear and periodic](03_nonlinear/README.md) · [Contact sheet](../../assets/synthetic-atlas/03_nonlinear/contact_sheet.png)
+- [Noise and heteroskedasticity](04_noise/README.md) · [Contact sheet](../../assets/synthetic-atlas/04_noise/contact_sheet.png)
+- [Outliers and robust estimation](05_robust/README.md) · [Contact sheet](../../assets/synthetic-atlas/05_robust/contact_sheet.png)
+- [High dimensional and collinear](06_dimension/README.md) · [Contact sheet](../../assets/synthetic-atlas/06_dimension/contact_sheet.png)
+- [Counts and exposure](07_counts/README.md) · [Contact sheet](../../assets/synthetic-atlas/07_counts/contact_sheet.png)
+- [Positive and semicontinuous responses](08_positive/README.md) · [Contact sheet](../../assets/synthetic-atlas/08_positive/contact_sheet.png)
+- [Conditional quantiles and uncertainty](09_quantiles/README.md) · [Contact sheet](../../assets/synthetic-atlas/09_quantiles/contact_sheet.png)
+- [Mixed-type practical tabular](10_tabular/README.md) · [Contact sheet](../../assets/synthetic-atlas/10_tabular/contact_sheet.png)
+- [Missing data and measurement errors](11_missing/README.md) · [Contact sheet](../../assets/synthetic-atlas/11_missing/contact_sheet.png)
+- [Grouped and hierarchical regression](12_grouped/README.md) · [Contact sheet](../../assets/synthetic-atlas/12_grouped/contact_sheet.png)
+- [Time series and forecasting](13_time/README.md) · [Contact sheet](../../assets/synthetic-atlas/13_time/contact_sheet.png)
+- [Distribution shift and extrapolation](14_shift/README.md) · [Contact sheet](../../assets/synthetic-atlas/14_shift/contact_sheet.png)
+- [Multioutput and structured targets](15_multioutput/README.md) · [Contact sheet](../../assets/synthetic-atlas/15_multioutput/contact_sheet.png)
+<!-- SYNTHETIC_GALLERY:END -->

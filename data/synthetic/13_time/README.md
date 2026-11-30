@@ -16,3 +16,69 @@ All files are generated, not observations of real people or systems. Exclude met
 | S128 | [structural_break](S128_structural_break.csv) | y_t=.03*t+4*I(t>=test_start)+noise | Regime change | 240 |
 | S129 | [variance_break](S129_variance_break.csv) | Noise increases at test_start | Variance drift | 240 |
 | S130 | [exogenous](S130_exogenous.csv) | y_t=.5*y_(t-1)+2*known_x_t+noise | Known exogenous input | 240 |
+
+<!-- SYNTHETIC_GALLERY:START -->
+## Dataset plots
+
+![Time series and forecasting contact sheet](../../../assets/synthetic-atlas/13_time/contact_sheet.png)
+
+### S121 · trend
+
+[CSV](S121_trend.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S121.png)
+
+![S121 data plot](../../../assets/synthetic-atlas/13_time/S121.png)
+
+### S122 · seasonal
+
+[CSV](S122_seasonal.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S122.png)
+
+![S122 data plot](../../../assets/synthetic-atlas/13_time/S122.png)
+
+### S123 · trend season
+
+[CSV](S123_trend_season.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S123.png)
+
+![S123 data plot](../../../assets/synthetic-atlas/13_time/S123.png)
+
+### S124 · ar1
+
+[CSV](S124_ar1.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S124.png)
+
+![S124 data plot](../../../assets/synthetic-atlas/13_time/S124.png)
+
+### S125 · ar2
+
+[CSV](S125_ar2.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S125.png)
+
+![S125 data plot](../../../assets/synthetic-atlas/13_time/S125.png)
+
+### S126 · random walk
+
+[CSV](S126_random_walk.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S126.png)
+
+![S126 data plot](../../../assets/synthetic-atlas/13_time/S126.png)
+
+### S127 · mean reversion
+
+[CSV](S127_mean_reversion.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S127.png)
+
+![S127 data plot](../../../assets/synthetic-atlas/13_time/S127.png)
+
+### S128 · structural break
+
+[CSV](S128_structural_break.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S128.png)
+
+![S128 data plot](../../../assets/synthetic-atlas/13_time/S128.png)
+
+### S129 · variance break
+
+[CSV](S129_variance_break.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S129.png)
+
+![S129 data plot](../../../assets/synthetic-atlas/13_time/S129.png)
+
+### S130 · exogenous
+
+[CSV](S130_exogenous.csv) · [Full PNG](../../../assets/synthetic-atlas/13_time/S130.png)
+
+![S130 data plot](../../../assets/synthetic-atlas/13_time/S130.png)
+<!-- SYNTHETIC_GALLERY:END -->

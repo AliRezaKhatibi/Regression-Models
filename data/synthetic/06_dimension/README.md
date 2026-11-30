@@ -16,3 +16,69 @@ All files are generated, not observations of real people or systems. Exclude met
 | S058 | [irrelevant_features](S058_irrelevant_features.csv) | 2 relevant and 18 nuisance predictors | Noise features | 160 |
 | S059 | [latent_factors](S059_latent_factors.csv) | 20 predictors from 3 latent factors; target depends on factors | Principal-component regression | 160 |
 | S060 | [anisotropic](S060_anisotropic.csv) | 12 features scaled across 10^-3 to 10^3 | Scaling effects | 160 |
+
+<!-- SYNTHETIC_GALLERY:START -->
+## Dataset plots
+
+![High dimensional and collinear contact sheet](../../../assets/synthetic-atlas/06_dimension/contact_sheet.png)
+
+### S051 · sparse 10
+
+[CSV](S051_sparse_10.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S051.png)
+
+![S051 data plot](../../../assets/synthetic-atlas/06_dimension/S051.png)
+
+### S052 · sparse 30
+
+[CSV](S052_sparse_30.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S052.png)
+
+![S052 data plot](../../../assets/synthetic-atlas/06_dimension/S052.png)
+
+### S053 · dense 12
+
+[CSV](S053_dense_12.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S053.png)
+
+![S053 data plot](../../../assets/synthetic-atlas/06_dimension/S053.png)
+
+### S054 · p gt n
+
+[CSV](S054_p_gt_n.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S054.png)
+
+![S054 data plot](../../../assets/synthetic-atlas/06_dimension/S054.png)
+
+### S055 · correlated 10
+
+[CSV](S055_correlated_10.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S055.png)
+
+![S055 data plot](../../../assets/synthetic-atlas/06_dimension/S055.png)
+
+### S056 · duplicate feature
+
+[CSV](S056_duplicate_feature.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S056.png)
+
+![S056 data plot](../../../assets/synthetic-atlas/06_dimension/S056.png)
+
+### S057 · near duplicate
+
+[CSV](S057_near_duplicate.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S057.png)
+
+![S057 data plot](../../../assets/synthetic-atlas/06_dimension/S057.png)
+
+### S058 · irrelevant features
+
+[CSV](S058_irrelevant_features.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S058.png)
+
+![S058 data plot](../../../assets/synthetic-atlas/06_dimension/S058.png)
+
+### S059 · latent factors
+
+[CSV](S059_latent_factors.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S059.png)
+
+![S059 data plot](../../../assets/synthetic-atlas/06_dimension/S059.png)
+
+### S060 · anisotropic
+
+[CSV](S060_anisotropic.csv) · [Full PNG](../../../assets/synthetic-atlas/06_dimension/S060.png)
+
+![S060 data plot](../../../assets/synthetic-atlas/06_dimension/S060.png)
+<!-- SYNTHETIC_GALLERY:END -->
