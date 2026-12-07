@@ -18,6 +18,8 @@ jupyter lab
 
 Select the installed kernel and run notebooks from top to bottom. Python 3.11 is the CI target. No external dataset download is needed.
 
+If imports fail, check `sys.executable` in a notebook cell and compare it with the Python interpreter in your virtual environment. To remove an obsolete kernel registration, run `jupyter kernelspec uninstall regression-academy`; this does not remove the virtual environment itself.
+
 ## Google Colab
 
 Open the Colab link in a track index, or choose File → Open notebook → GitHub and enter the repository URL. If necessary run `%pip install "scikit-learn>=1.4,<2" "statsmodels>=0.14,<1"` in a new cell and restart the runtime. The notebooks are standalone. Relative links to local course files are easiest to use in GitHub or a clone.
@@ -39,6 +41,8 @@ python scripts/benchmark_research.py --output .course-output/benchmark
 ```
 
 Results are written under ignored .course-output or generated asset folders. CI runs advanced labs in three shards and publishes executed notebooks and numerical outputs as downloadable artifacts.
+
+Run the generation and `--save` commands in a clean working tree or a disposable clone when you only want to inspect results. Use `git status --short` and `git diff --stat` afterward to identify any changed tracked files before committing or sharing the results.
 
 ## Common problems
 
